@@ -1,0 +1,18 @@
+{
+  "name": "app-de-metas",
+  "version": "1.0.0",
+  "description": "App de Metas no terminal, feito na NLW Pocket JavaScript (trilha iniciante) da Rocketseat",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^5.3.8"
+  },
+  "overrides": {
+    "tmp": "^0.2.7"
+  }
+}
