@@ -1,4 +1,4 @@
-<h1 align="center">🎯 App de Metas</h1>
+<h1 align="center">🎯 Goal Tracker</h1>
 
 <p align="center">
   Um app de terminal para organizar metas pessoais: você cadastra as metas, marca as que já cumpriu, vê quais estão realizadas e quais ainda estão abertas, e apaga as que não quer mais. Tudo fica salvo num arquivo JSON.
@@ -10,7 +10,7 @@
 
 ## 📌 Sobre
 
-Fiz esse projeto em 2024 acompanhando as três aulas da **NLW Pocket: JavaScript**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha iniciante. A trilha começa do zero, com a lógica de programação e os fundamentos do JavaScript, e termina com um app de metas que roda no terminal com **Node.js**.
+Fiz esse projeto em 2024 acompanhando as três aulas da **NLW Pocket: JavaScript**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha iniciante. A trilha começa do zero, com a lógica de programação e os fundamentos do JavaScript, e termina com um app de metas que roda no terminal com **Node.js**. Nas aulas ele se chama **App de Metas**, por isso é esse o nome que aparece quando o app abre.
 
 | Aula | O que entra no projeto |
 |---|---|
@@ -22,7 +22,7 @@ O repositório está organizado assim:
 
 | Pasta / arquivo | O que tem |
 |---|---|
-| [`index.js`](index.js) | O App de Metas |
+| [`index.js`](index.js) | O app de metas |
 | [`fundamentos/`](fundamentos/) | Os exercícios da primeira aula, um arquivo para cada assunto |
 | [`docs/aula.md`](docs/aula.md) | As anotações dos assuntos vistos nas aulas |
 | [`docs/todo.md`](docs/todo.md) | A lista de funcionalidades que guiou o app |
@@ -69,6 +69,7 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Metas repetidas atrapalhavam a lista.** Com duas metas iguais, marcar uma só marcava a primeira, e deletar uma apagava as duas. Agora o app avisa quando a meta já foi cadastrada.
 - **Meta só com espaços era aceita**; agora os espaços das pontas são tirados antes de conferir se ela está vazia.
 - **Um `metas.json` que não tivesse uma lista** (por exemplo, só `{}`) fazia o app quebrar ao cadastrar uma meta; agora ele começa com a lista vazia.
+- **Corrigi a mensagem "Meta(s) deleta(s)"** para "Meta(s) deletada(s)" e alguns erros de digitação nas anotações.
 - **Organizei o repositório**: os exercícios da primeira aula, que na aula iam sendo apagados do `index.js`, ficaram separados na pasta `fundamentos/`, e as anotações foram para a pasta `docs/`.
 - **Atualizei o pacote `tmp`**, usado por dentro do inquirer, que tinha um aviso de segurança no `npm audit`.
 
@@ -97,6 +98,7 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - Ler e salvar arquivos com o módulo **fs** (`fs.promises`) e tratar erros com `try`/`catch`
 - Transformar os dados com `JSON.parse()` e `JSON.stringify()`
 - Limpar o terminal com `console.clear()` para mostrar só a mensagem e o menu
+- Fazer commits a cada etapa e publicar o projeto no **GitHub**
 
 ## 🙏 Créditos
 

@@ -1,7 +1,7 @@
 {
-  "name": "app-de-metas",
+  "name": "goal-tracker",
   "version": "1.0.0",
-  "description": "App de Metas no terminal, feito na NLW Pocket JavaScript (trilha iniciante) da Rocketseat",
+  "description": "Goal Tracker: app de metas no terminal, feito na NLW Pocket JavaScript (trilha iniciante) da Rocketseat",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
