@@ -69,7 +69,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Metas repetidas atrapalhavam a lista.** Com duas metas iguais, marcar uma só marcava a primeira, e deletar uma apagava as duas. Agora o app avisa quando a meta já foi cadastrada.
 - **Meta só com espaços era aceita**; agora os espaços das pontas são tirados antes de conferir se ela está vazia.
 - **Um `metas.json` que não tivesse uma lista** (por exemplo, só `{}`) fazia o app quebrar ao cadastrar uma meta; agora ele começa com a lista vazia.
-- **Corrigi a mensagem "Meta(s) deleta(s)"** para "Meta(s) deletada(s)" e alguns erros de digitação nas anotações.
 - **Organizei o repositório**: os exercícios da primeira aula, que na aula iam sendo apagados do `index.js`, ficaram separados na pasta `fundamentos/`, e as anotações foram para a pasta `docs/`.
 - **Atualizei o pacote `tmp`**, usado por dentro do inquirer, que tinha um aviso de segurança no `npm audit`.
 
@@ -98,7 +97,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - Ler e salvar arquivos com o módulo **fs** (`fs.promises`) e tratar erros com `try`/`catch`
 - Transformar os dados com `JSON.parse()` e `JSON.stringify()`
 - Limpar o terminal com `console.clear()` para mostrar só a mensagem e o menu
-- Fazer commits a cada etapa e publicar o projeto no **GitHub**
 
 ## 🙏 Créditos
 
