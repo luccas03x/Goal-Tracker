@@ -37,6 +37,14 @@ O repositório está organizado assim:
 - **Mensagens** no topo da tela avisando o que aconteceu (meta cadastrada, metas deletadas, nenhuma meta selecionada...)
 - **Metas salvas** no arquivo `metas.json`, que é carregado de novo quando o app abre
 
+## 🛠️ Tecnologias
+
+- JavaScript
+- Node.js (com o módulo `fs` para ler e salvar o arquivo)
+- [@inquirer/prompts](https://www.npmjs.com/package/@inquirer/prompts) (menus e perguntas no terminal)
+- JSON
+- Git e GitHub
+
 ## ▶️ Como executar
 
 Precisa ter o **Node.js** instalado (versão 18 ou mais nova).
@@ -71,14 +79,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Um `metas.json` que não tivesse uma lista** (por exemplo, só `{}`) fazia o app quebrar ao cadastrar uma meta; agora ele começa com a lista vazia.
 - **Organizei o repositório**: os exercícios da primeira aula, que na aula iam sendo apagados do `index.js`, ficaram separados na pasta `fundamentos/`, e as anotações foram para a pasta `docs/`.
 - **Atualizei o pacote `tmp`**, usado por dentro do inquirer, que tinha um aviso de segurança no `npm audit`.
-
-## 🛠️ Tecnologias
-
-- JavaScript
-- Node.js (com o módulo `fs` para ler e salvar o arquivo)
-- [@inquirer/prompts](https://www.npmjs.com/package/@inquirer/prompts) (menus e perguntas no terminal)
-- JSON
-- Git e GitHub
 
 ## 🧠 O que eu aprendi
 
